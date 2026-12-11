@@ -1,4 +1,4 @@
-### Hi, I'm Vansh Gaurav 👋
+### Hi, I'm Vansh Gaurav
 
 First-year **B.Tech CSE** undergrad at **USICT, GGSIPU** (New Delhi). I build zero-internet peer-to-peer web tools, automotive utility platforms, and C/C++ systems, with roots in robotics and hardware prototyping.
 
