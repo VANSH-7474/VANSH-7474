@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner-nothing.png" alt="Vansh Gaurav — VANSH-7474 // USICT" width="100%" />
+  <img src="./banner-nothing.png.png" alt="Vansh Gaurav — VANSH-7474 // USICT" width="100%" />
 </p>
 
 <p align="center">
