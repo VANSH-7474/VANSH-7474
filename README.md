@@ -1,47 +1,47 @@
-### Hi, I'm Vansh Gaurav
+<!-- Optional: Drop a custom 1200x300 dark banner here once you add it to your repo -->
+<!-- <p align="center"><img src="./banner.png" alt="Vansh Gaurav Banner" width="100%" /></p> -->
 
-First-year **B.Tech CSE** undergrad at **USICT, GGSIPU** (New Delhi). I build zero-internet peer-to-peer web tools, automotive utility platforms, and C/C++ systems, with roots in robotics and hardware prototyping.
+<h2 align="left">Vansh Gaurav</h2>
+
+<p align="left">
+  First-year <strong>B.Tech CSE</strong> undergrad at <strong>USICT, GGSIPU</strong> (New Delhi).<br/>
+  Building local-first P2P web tools, automotive utility platforms, and C/C++ systems—with roots in robotics and hardware prototyping.
+</p>
+
+<p align="left">
+  <a href="https://your-portfolio-link.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/your-handle" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+  <a href="mailto:vanshgaurav24@gmail.com">
+    <img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+</p>
 
 ---
 
 ### Featured Builds
 
-- **[ZeroGrid](https://github.com/VANSH-7474/ZeroGrid)** — Zero-internet peer-to-peer campus LAN file-sharing and collaborative workspace built with **Node.js, Socket.io, and WebRTC Data Channels**.
-- **[Rig-Ready](https://github.com/VANSH-7474/Rig-Ready)** — Automotive maintenance analytics and off-road trail capability platform built with **React and Tailwind CSS**.
-- **[Convo-Sync](https://github.com/VANSH-7474/Convo-Sync)** — Group navigation and communication web app engineered for low-network environments.
+| Project | What It Does | Core Stack |
+| :--- | :--- | :--- |
+| **[ZeroGrid](https://github.com/VANSH-7474/ZeroGrid)** | Zero-internet peer-to-peer campus LAN file-sharing & collaborative workspace | `Node.js` `Socket.io` `WebRTC` `React` |
+| **[Rig-Ready](https://github.com/VANSH-7474/Rig-Ready)** | Automotive maintenance analytics & off-road trail capability platform | `React` `Tailwind CSS` |
+| **[Convo-Sync](https://github.com/VANSH-7474/Convo-Sync)** | Group navigation & communication web app built for low-network environments | `JavaScript` `WebSockets` |
 
 ---
 
 ### Tech Stack
 
-**Languages**  
-![C](https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-0d1117?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=white)
-
-**Web & Backend**  
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=white)
-
-**Tools & Hardware**  
-![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-0d1117?style=flat-square&logo=figma&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-0d1117?style=flat-square&logo=arduino&logoColor=white)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,react,nodejs,tailwind,supabase,mongodb,git,figma,arduino&theme=dark&perline=6" alt="Tech Stack" />
+</p>
 
 ---
 
 ### Currently Focused On
-- Data Structures & Algorithms in **C++**
-- Local-first & low-connectivity web architectures (**WebRTC / WebSockets**)
-- Embedded systems & robotics with **USICT ACM Robotics**
 
----
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=VANSH-7474&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=8b949e&icon_color=58a6ff" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VANSH-7474&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=8b949e" height="150" />
-</p>
+- **Systems & Core CS** — Data Structures & Algorithms in `C++`
+- **Local-First Web** — Low-connectivity & peer-to-peer architectures (`WebRTC` / `WebSockets`)
+- **Hardware & Robotics** — Embedded prototyping with **USICT ACM Robotics**
