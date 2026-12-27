@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" width="880" height="264">
+  <defs>
+    <style>
+      .sans { font-family: 'Helvetica Neue', Helvetica, Arial, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="880" height="264" fill="#080808" />
+  <rect x="0.5" y="0.5" width="879" height="263" fill="none" stroke="#26262a" stroke-width="1" />
+  <path d="M 0 10 L 0 0 L 10 0 M 870 0 L 880 0 L 880 10 M 0 254 L 0 264 L 10 264 M 870 264 L 880 264 L 880 254" fill="none" stroke="#71717a" stroke-width="1.5" />
+
+  <line x1="0" y1="42" x2="880" y2="42" stroke="#26262a" stroke-width="1" />
+  <line x1="388" y1="0" x2="388" y2="264" stroke="#26262a" stroke-width="1" />
+  <path d="M 383 42 L 393 42 M 388 37 L 388 47" stroke="#52525b" stroke-width="1" />
+
+  
+  <text x="24" y="25" fill="#63636e" font-size="9" font-weight="700" letter-spacing="1.5" class="mono">INDEX 02 / TOOLKIT</text>
+  <text x="412" y="25" fill="#63636e" font-size="9" font-weight="700" letter-spacing="1.5" class="mono">INDEX 03 / LOG</text>
+
+  
+  <text x="24" y="70" fill="#63636e" font-size="9.5" letter-spacing="1" class="mono">LANG</text>
+  <text x="96" y="70" fill="#f4f4f5" font-size="11.5" class="mono">C · C++ · Python · JS</text>
+  <line x1="24" y1="86" x2="364" y2="86" stroke="#1e1e22" stroke-width="1" />
+
+  <text x="24" y="114" fill="#63636e" font-size="9.5" letter-spacing="1" class="mono">WEB</text>
+  <text x="96" y="114" fill="#f4f4f5" font-size="11.5" class="mono">React · Node · Tailwind</text>
+  <line x1="24" y1="130" x2="364" y2="130" stroke="#1e1e22" stroke-width="1" />
+
+  <text x="24" y="158" fill="#63636e" font-size="9.5" letter-spacing="1" class="mono">P2P</text>
+  <text x="96" y="158" fill="#f4f4f5" font-size="11.5" class="mono">WebRTC · Socket.io</text>
+  <line x1="24" y1="174" x2="364" y2="174" stroke="#1e1e22" stroke-width="1" />
+
+  <text x="24" y="202" fill="#63636e" font-size="9.5" letter-spacing="1" class="mono">DATA</text>
+  <text x="96" y="202" fill="#d4d4d8" font-size="11.5" class="mono">Supabase · MongoDB</text>
+  <line x1="24" y1="218" x2="364" y2="218" stroke="#1e1e22" stroke-width="1" />
+
+  <text x="24" y="244" fill="#63636e" font-size="9.5" letter-spacing="1" class="mono">HW</text>
+  <text x="96" y="244" fill="#d4d4d8" font-size="11.5" class="mono">Arduino · Git · Figma</text>
+
+  
+  <text x="412" y="70" fill="#ef4444" font-size="9.5" font-weight="700" letter-spacing="1" class="mono">2026</text>
+  <text x="466" y="70" fill="#f4f4f5" font-size="11.5" class="sans">USICT ACM Robotics · Azinhack '26 (Team BYTERS)</text>
+  <line x1="412" y1="86" x2="856" y2="86" stroke="#1e1e22" stroke-width="1" />
+
+  <text x="412" y="114" fill="#a1a1aa" font-size="9.5" letter-spacing="1" class="mono">2026</text>
+  <text x="466" y="114" fill="#d4d4d8" font-size="11.5" class="sans">Alumni Judge · DAV Public School, Vasant Kunj</text>
+  <line x1="412" y1="130" x2="856" y2="130" stroke="#1e1e22" stroke-width="1" />
+
+  <text x="412" y="158" fill="#a1a1aa" font-size="9.5" letter-spacing="1" class="mono">2025</text>
+  <text x="466" y="158" fill="#d4d4d8" font-size="11.5" class="sans">Top 30 (Phase 2) · Solve for Society '25</text>
+  <line x1="412" y1="174" x2="856" y2="174" stroke="#1e1e22" stroke-width="1" />
+
+  <text x="412" y="202" fill="#63636e" font-size="9.5" letter-spacing="1" class="mono">PREV</text>
+  <text x="466" y="202" fill="#a1a1aa" font-size="11.5" class="sans">Secretary &amp; Electronics Head · Spark Society</text>
+  <line x1="412" y1="218" x2="856" y2="218" stroke="#1e1e22" stroke-width="1" />
+
+  
+  <circle cx="416" cy="240" r="2" fill="#ef4444" />
+  <circle cx="428" cy="240" r="2" fill="#52525b" />
+  <circle cx="440" cy="240" r="2" fill="#f4f4f5" />
+  <circle cx="452" cy="240" r="2" fill="#3f3f46" />
+  <circle cx="464" cy="240" r="2" fill="#a1a1aa" />
+  <circle cx="476" cy="240" r="2" fill="#27272a" />
+  <circle cx="488" cy="240" r="2" fill="#52525b" />
+  <circle cx="500" cy="240" r="2" fill="#27272a" />
+  <circle cx="512" cy="240" r="2" fill="#18181b" />
+  <text x="856" y="243.5" fill="#52525b" font-size="9" letter-spacing="1.4" text-anchor="end" class="mono">VANSH-7474 // END</text>
+</svg>
