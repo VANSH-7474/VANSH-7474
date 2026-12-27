@@ -1,5 +1,6 @@
-<!-- Optional: Drop a custom 1200x300 dark banner here once you add it to your repo -->
-<!-- <p align="center"><img src="./banner.png" alt="Vansh Gaurav Banner" width="100%" /></p> -->
+<p align="center">
+  <img src="./banner.png" alt="Vansh Gaurav Banner" width="100%" />
+</p>
 
 <h2 align="left">Vansh Gaurav</h2>
 
