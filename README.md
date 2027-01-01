@@ -14,11 +14,19 @@ I’m interested in how software handles failure. If a browser says a file trans
 
 ## Projects
 
-- **[ZeroGrid](https://github.com/VANSH-7474/zerogrid)** · I’m building a file-sharing app that works without an account. The React interface handles multi-file selection and size tracking. Next up is connecting browsers with WebRTC.
-- **[Rig-Ready](https://github.com/VANSH-7474/Rig-Ready)** · A web app for tracking vehicle maintenance and assessing off-road capability.
-- **[Student Index](https://github.com/VANSH-7474/Student-Index)** · An India-first directory of 74+ verified student perks across eight categories. Students can save offers, track claims and export renewal reminders. A weekly GitHub Actions workflow uses Gemini with Google Search to discover offers and checks the links before publishing.
-- **[Project CHAOS](https://github.com/VANSH-7474/PROJECT-CHAOS)** · An early Python experiment exploring whether multiple AI agents can spot software failures, starting with failed downloads.
+<p>
+  <a href="https://github.com/VANSH-7474/zerogrid"><img width="100%" src="./assets/zerogrid.svg" alt="ZeroGrid — Peer-to-peer file sharing. React interface built · WebRTC planned. React / JavaScript"></a><br>
+  <a href="https://github.com/VANSH-7474/Rig-Ready"><img width="100%" src="./assets/Rig-Ready.svg" alt="Rig-Ready — Vehicle maintenance tracking. Off-road capability assessment. React / Tailwind CSS"></a><br>
+  <a href="https://github.com/VANSH-7474/Student-Index"><img width="100%" src="./assets/Student-Index.svg" alt="Student Index — 74+ student perks across India. Weekly offer updates with Gemini. TypeScript / Actions"></a><br>
+  <a href="https://github.com/VANSH-7474/PROJECT-CHAOS"><img width="100%" src="./assets/PROJECT-CHAOS.svg" alt="Project CHAOS — Multi-agent software testing. First experiment · failed downloads. Python"></a>
+</p>
 
 ## Tech stack
 
 <img src="https://skillicons.dev/icons?i=c,python,js,ts,react,css,vite,nodejs,git,githubactions&amp;perline=10" width="460" alt="C, Python, JavaScript, TypeScript, React, CSS, Vite, Node.js, Git and GitHub Actions">
+
+## GitHub activity
+
+<img src="./assets/stats.svg" width="100%" alt="GitHub streaks and contributions over the last 365 days">
+
+<img src="./assets/snake.svg" width="100%" alt="Animated snake following my GitHub contributions">
