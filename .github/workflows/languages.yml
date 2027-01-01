@@ -1,0 +1,31 @@
+name: Language breakdown
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/languages.py', '.github/workflows/languages.yml']
+  schedule:
+    - cron: '45 1,13 * * *'
+permissions:
+  contents: write
+concurrency: language-breakdown
+jobs:
+  languages:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Count public code bytes
+        run: python3 .github/languages.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+      - name: Publish chart
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/languages.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh language breakdown'
+          git pull --rebase
+          git push

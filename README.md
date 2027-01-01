@@ -25,6 +25,8 @@ I’m interested in how software handles failure. If a browser says a file trans
 
 <img src="https://skillicons.dev/icons?i=c,python,js,ts,react,css,vite,nodejs,git,githubactions&amp;perline=10" width="460" alt="C, Python, JavaScript, TypeScript, React, CSS, Vite, Node.js, Git and GitHub Actions">
 
+<img src="./assets/languages.svg" width="100%" alt="Language percentages by code bytes across public non-fork repositories">
+
 ## GitHub activity
 
 <img src="./assets/stats.svg" width="100%" alt="GitHub streaks and contributions over the last 365 days">
