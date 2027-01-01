@@ -30,8 +30,8 @@ def chart(totals, caption):
     h = 154+58*max(1,(len(items)+2)//3)
     colors = ['#65dfff','#538fff','#bda3ff','#54dfac','#ffc471','#fb87af','#adceff','#e0e68a']
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{h}" viewBox="0 0 1200 {h}">
-<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#10141c"/><stop offset="1" stop-color="#102853"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#85baff" stroke-opacity=".09" fill="none"/></pattern>
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#08090b"/><stop offset="1" stop-color="#18191c"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#92959b" stroke-opacity=".09" fill="none"/></pattern>
 <clipPath id="bar"><rect x="40" y="88" width="1120" height="20" rx="10"/></clipPath></defs>
 <rect width="1200" height="{h}" rx="14" fill="url(#bg)"/><rect width="1200" height="{h}" rx="14" fill="url(#grid)"/>
 <g font-family="Arial,sans-serif" fill="#f3f7ff"><text x="40" y="55" font-size="31" font-weight="bold">Languages</text>

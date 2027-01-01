@@ -24,7 +24,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/snake.svg?color_snake=#60e5ff&color_dots=#192b44,#204583,#286ad3,#459cff,#aadfff
+            assets/snake.svg?color_snake=#60e5ff&color_dots=#25262b,#204583,#286ad3,#459cff,#aadfff
       - name: Refresh profile assets
         run: |
           test -s assets/snake.svg

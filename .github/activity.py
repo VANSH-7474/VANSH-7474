@@ -23,7 +23,7 @@ def render(values):
     for i,(label,value) in enumerate(zip(['Contributions','Current streak','Longest streak','Active days'],values)):
         x = 150+300*i
         if i:
-            svg += f'<path d="M{x-150} 56v90" stroke="#38567d"/>'
+            svg += f'<path d="M{x-150} 56v90" stroke="#393a40"/>'
         svg += f'<text x="{x}" y="102" font-size="52" font-weight="bold" fill="#75dfff">{value}</text><text x="{x}" y="143" font-size="23" fill="#deebff">{label}</text>'
     Path('assets/stats.svg').write_text(svg+'</g></svg>')
 

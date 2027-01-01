@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 286" width="1200" height="286">
 <title>Vansh Gaurav — Software Engineering, AI &amp; Cybersecurity</title>
 <defs>
-<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#10141c"/><stop offset="1" stop-color="#102853"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#85baff" stroke-opacity=".09" fill="none"/></pattern>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#08090b"/><stop offset="1" stop-color="#18191c"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#92959b" stroke-opacity=".09" fill="none"/></pattern>
 <style>
 text{font-family:Arial,sans-serif;fill:#f4f8ff}
 .m text,.m{font-family:'Liberation Mono',monospace}
@@ -28,10 +28,10 @@ text{font-family:Arial,sans-serif;fill:#f4f8ff}
 <path id="track" d="M658 225h48l46-46h48" opacity=".45"/>
 <use href="#track" class="signal" stroke="#82edff" stroke-dasharray="24 236"/>
 </g>
-<rect x="794" y="40" width="354" height="206" rx="13" fill="#0b1220" stroke="#365782"/>
+<rect x="794" y="40" width="354" height="206" rx="13" fill="#0b0c0e" stroke="#393b40"/>
 <g class="m" font-size="19">
 <text x="823" y="75" style="fill:#91abcc" font-size="16">zerogrid / files.js</text>
-<path d="M795 92H1147" stroke="#243653"/>
+<path d="M795 92H1147" stroke="#28292e"/>
 <text x="821" y="129"><tspan fill="#cdabff">const</tspan> bytes = files.<tspan fill="#84ccff">reduce</tspan>(</text>
 <text x="840" y="162">(sum, { file }) <tspan fill="#cdabff">=&gt;</tspan></text>
 <text x="840" y="195" clip-path="url(#line)">sum + file.size, <tspan fill="#67e8cf">0</tspan></text>
