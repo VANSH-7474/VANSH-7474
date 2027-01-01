@@ -1,39 +1,24 @@
-<p align="center">
-  <img src="./banner-nothing.png.png" alt="Vansh Gaurav — VANSH-7474 // USICT" width="100%" />
-</p>
+<img src="./banner.svg" width="100%" alt="Vansh Gaurav — B.Tech CSE at USICT | Software Engineering, AI & Cybersecurity">
 
 <p align="center">
-  <a href="mailto:vanshgaurav24@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111113?style=flat-square&logo=gmail&logoColor=f4f4f5" alt="Email" /></a>&nbsp;
-  <a href="https://github.com/VANSH-7474?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-111113?style=flat-square&logo=github&logoColor=f4f4f5" alt="Repositories" /></a>&nbsp;
-  <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/PORTFOLIO-111113?style=flat-square&logo=vercel&logoColor=ef4444" alt="Portfolio" /></a>&nbsp;
-  <a href="www.linkedin.com/in/vansh-gaurav-4b6047403"><img src="https://img.shields.io/badge/LINKEDIN-111113?style=flat-square&logo=linkedin&logoColor=f4f4f5" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/vansh-gaurav-4b6047403"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969da?style=flat-square"></a>
+  <a href="mailto:vanshgaurav24@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-30363d?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a>
+  <a href="https://github.com/VANSH-7474?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-21262d?style=flat-square&amp;logo=github"></a>
 </p>
 
-<p align="center">
-  <img src="./spec.svg" alt="Profile Specifications" width="100%" />
-</p>
+## About
 
-<p align="center">
-  <a href="https://github.com/VANSH-7474/ZeroGrid">
-    <img src="./build-zerogrid.svg" alt="01 ZeroGrid" width="100%" />
-  </a>
-</p>
+I’m Vansh, a first-year Computer Science and Engineering student at **USICT, GGSIPU** in New Delhi and a member of **USICT ACM Robotics**.
 
-<p align="center">
-  <a href="https://github.com/VANSH-7474/Rig-Ready">
-    <img src="./build-rigready.svg" alt="02 Rig-Ready" width="100%" />
-  </a>
-</p>
+I’m interested in how software handles failure. If a browser says a file transfer finished, how can we check that the right file actually arrived? That question connects two things I’m learning about right now — peer-to-peer networking and AI-assisted testing.
 
-<p align="center">
-  <a href="https://github.com/VANSH-7474/Convo-Sync">
-    <img src="./build-convosync.svg" alt="03 Convo-Sync" width="100%" />
-  </a>
-</p>
+## Projects
 
-<p align="center">
-  <img src="./index.svg" alt="Toolkit and Track Record" width="100%" />
-</p>
+- **[ZeroGrid](https://github.com/VANSH-7474/zerogrid)** · I’m building a file-sharing app that works without an account. The React interface handles multi-file selection and size tracking. Next up is connecting browsers with WebRTC.
+- **[Rig-Ready](https://github.com/VANSH-7474/Rig-Ready)** · A web app for tracking vehicle maintenance and assessing off-road capability.
+- **[Student Index](https://github.com/VANSH-7474/Student-Index)** · An India-first directory of 74+ verified student perks across eight categories. Students can save offers, track claims and export renewal reminders. A weekly GitHub Actions workflow uses Gemini with Google Search to discover offers and checks the links before publishing.
+- **[Project CHAOS](https://github.com/VANSH-7474/PROJECT-CHAOS)** · An early Python experiment exploring whether multiple AI agents can spot software failures, starting with failed downloads.
 
-<!-- Uncomment after the snake Action completes -->
-<!-- <p align="center"><img src="https://raw.githubusercontent.com/VANSH-7474/VANSH-7474/output/github-snake-dark.svg" alt="Contribution Grid Snake" width="100%" /></p> -->
+## Tech stack
+
+<img src="https://skillicons.dev/icons?i=c,python,js,ts,react,css,vite,nodejs,git,githubactions&amp;perline=10" width="460" alt="C, Python, JavaScript, TypeScript, React, CSS, Vite, Node.js, Git and GitHub Actions">
