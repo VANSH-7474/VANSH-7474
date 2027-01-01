@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92">
+<path d="M40 32h1120" stroke="#233e62" stroke-width="14" stroke-dasharray="14 6"/>
+<path d="M40 32h1120" stroke="#60e5ff" stroke-width="14" stroke-dasharray="94 1120"><animate attributeName="stroke-dashoffset" from="94" to="-1120" dur="6s" repeatCount="indefinite"/></path>
+<text x="600" y="79" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#849dbb">Waiting for the first Profile activity run</text></svg>
